@@ -19,3 +19,14 @@ A mockup is a visual way of representing a product. While a wireframe mostly rep
 A prototype is often a high fidelity representation of the final product which is meant to simulate user interaction. Unlike the previous two, a prototype is clickable and thus allows the user to experience content and interactions in the interface. In fact, a prototype is very much like the final product itself.
 
 source: https://uxplanet.org/wireframe-mockup-prototype-what-is-what-8cf2966e5a8b
+
+## Databases
+
+https://app.lucidchart.com
+
+https://www.youtube.com/watch?v=ZS_kXvOeQ5Y
+
+
+## React
+
+https://reactrouter.com/web/example/preventing-transitions
