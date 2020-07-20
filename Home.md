@@ -85,7 +85,7 @@ source: https://www.sqlite.org/datatype3.html
 
 - Under root folder `.../Driving-Licence-App$` 
 - write in terminal `npm install` (if it fails)
-- write in terminal `npm install bcrypt` `npm install body-parser` ...
+- write in terminal `npm install bcrypt` `npm install body-parser` and all the other dependencies...
 
 after completing installation of the dependencies, you can enter `npm run dev-api`
 
