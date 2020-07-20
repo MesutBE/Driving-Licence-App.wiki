@@ -45,6 +45,97 @@ Each value stored in an SQLite database (or manipulated by the database engine) 
 
 source: https://www.sqlite.org/datatype3.html
 
+## Starting Project 
+
+### Starting from backend..
+
+- Because of `.gitignore` (see .gitignore file on the root folder) file you need to install manually the dependencies.
+
+```javascript
+{
+  "name": "cooool",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"npm run dev-api\" \"npm run dev-client\"",
+    "dev-api": "nodemon api/dev.js",
+    "dev-client": "cd client && npm run start",
+    "start": "node index.js",
+    "heroku-postbuild": "cd client && npm install && npm run build",
+    "test": "cd api && jest --collectCoverage=true --forceExit",
+    "test:watch": "cd api && jest --watch --collectCoverage=true --runInBand --detectOpenHandles"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^4.0.1",
+    "body-parser": "^1.19.0",
+    "cookie-parser": "^1.4.5",
+    "cors": "^2.8.5",
+    "express": "^4.17.1",
+    "jsonwebtoken": "^8.5.1",
+    "mongoose": "^5.9.7"
+  },
+  "devDependencies": {
+    "concurrently": "^5.1.0",
+    "nodemon": "^2.0.2",
+    "jest": "^25.1.0",
+    "supertest": "^4.0.2"
+  }
+}
+```
+
+- Under root folder `.../Driving-Licence-App$` 
+- write in terminal `npm install` (if it fails)
+- write in terminal `npm install bcrypt` `npm install body-parser` ...
+
+after completing installation of the dependencies, you can enter `npm run dev-api`
+
+### Starting frontend..
+
+```javascript
+{
+  "name": "phht",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@testing-library/jest-dom": "^4.2.4",
+    "@testing-library/react": "^9.5.0",
+    "@testing-library/user-event": "^7.2.1",
+    "react": "^16.13.1",
+    "react-dom": "^16.13.1",
+    "react-router-dom": "^5.2.0",
+    "react-scripts": "^3.4.0"
+  },
+  "scripts": {
+    "start": "SKIP_PREFLIGHT_CHECK=true react-scripts start",
+    "build": "SKIP_PREFLIGHT_CHECK=true react-scripts build",
+    "test": "SKIP_PREFLIGHT_CHECK=true react-scripts test  --collectCoverage=true",
+    "test:watch": "SKIP_PREFLIGHT_CHECK=true react-scripts test --watch  --collectCoverage=true",
+    "eject": "SKIP_PREFLIGHT_CHECK=true react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": "react-app"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "proxy": "http://localhost:5000"
+}
+```
+
+- Under client folder `.../Driving-Licence-App/client$`
+- write in terminal `npm run build` or `npm run-script build`
+- after building completed. First you need to start serving your backend and then make request from frontend to see `welcome` message.
+- you can write in terminal on the root folder `.../Driving-Licence-App$` `npm run dev`, it will automatically done `"concurrently \"npm run dev-api\" \"npm run dev-client\""` so you will see your frontend page. 
+
 
 ## React
 
