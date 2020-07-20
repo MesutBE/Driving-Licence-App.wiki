@@ -87,7 +87,8 @@ source: https://www.sqlite.org/datatype3.html
 - write in terminal `npm install` (if it fails)
 - write in terminal `npm install bcrypt` `npm install body-parser` and all the other dependencies...
 
-after completing installation of the dependencies, you can enter `npm run dev-api`
+after completing installation of the dependencies, you can enter `npm run dev-api` to work only on your backend.
+You can test your codes with `postman` in this case. 
 
 ### Starting frontend..
 
@@ -137,6 +138,6 @@ after completing installation of the dependencies, you can enter `npm run dev-ap
 - you can write in terminal on the root folder `.../Driving-Licence-App$` `npm run dev`, it will automatically done `"concurrently \"npm run dev-api\" \"npm run dev-client\""` so you will see your frontend page. 
 
 
-## React
+## React Helpful Resources
 
 https://reactrouter.com/web/example/preventing-transitions
