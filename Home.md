@@ -141,3 +141,7 @@ You can test your codes with `postman` in this case.
 ## React Helpful Resources
 
 https://reactrouter.com/web/example/preventing-transitions
+
+### React Async/Await
+
+https://www.robinwieruch.de/react-hooks-fetch-data
